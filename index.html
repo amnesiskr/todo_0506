@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <div class="filter-tabs">
+      <button class="tab active" data-filter="all">전체</button>
+      <button class="tab" data-filter="active">진행중</button>
+      <button class="tab" data-filter="done">완료</button>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="todoInput" placeholder="할 일을 입력하세요..." />
+      <input type="date" id="todoDate" />
+      <button id="addBtn">추가</button>
+    </div>
+
+    <ul id="todoList"></ul>
+
+    <div class="footer">
+      <span id="countText"></span>
+      <button id="clearDoneBtn">완료 항목 삭제</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
